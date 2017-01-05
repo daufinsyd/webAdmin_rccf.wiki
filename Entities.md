@@ -1,5 +1,7 @@
 # User
-## status
+## Elmts
+### activated (from FOS)
+### status
 
 
 # Rasp
@@ -13,6 +15,7 @@
 
 ### VolMax
  0% to 100%
+
  5% (or less) should switch status to 2
 
 # Ufr
